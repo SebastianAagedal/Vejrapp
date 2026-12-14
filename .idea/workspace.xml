@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d9a1e1da-30eb-4a1b-9695-e27a8aa17b67" name="Changes" comment="Lavet projekt for koden">
-      <change beforePath="$PROJECT_DIR$/Main.py" beforeDir="false" afterPath="$PROJECT_DIR$/Main.py" afterDir="false" />
+    <list default="true" id="d9a1e1da-30eb-4a1b-9695-e27a8aa17b67" name="Changes" comment="Ændrede til København">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,11 +75,20 @@
       <option name="project" value="LOCAL" />
       <updated>1796205097359</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Ændrede til København">
+      <option name="closed" value="true" />
+      <created>1796206540982</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796206540982</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Lavet projekt for koden" />
-    <option name="LAST_COMMIT_MESSAGE" value="Lavet projekt for koden" />
+    <MESSAGE value="Ændrede til København" />
+    <option name="LAST_COMMIT_MESSAGE" value="Ændrede til København" />
   </component>
 </project>

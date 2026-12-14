@@ -11,7 +11,8 @@ cache_session = requests_cache.CachedSession('.cache', expire_after=3600)
 retry_session = retry(cache_session, retries=5, backoff_factor=0.2)
 openmeteo = openmeteo_requests.Client(session=retry_session)
 
-url = "https://air-quality-api.open-meteo.com/v1/air-quality"
+# API_URL til Copenhagen for NO2 og CO2 i 5 dage forecast
+url = "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=55.6759&longitude=12.5655&hourly=nitrogen_dioxide,carbon_dioxide"
 params = {
     "latitude": 52.52,
     "longitude": 13.41,
